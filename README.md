@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi 👋 I'm Supesh Deshmukh
 
-<!--
-**SupeshDe/SupeshDe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE Student
+💻 Learning Java, DSA, Salesforce & Web Development
+🚀 Building AI and Salesforce Projects
 
-Here are some ideas to get you started:
+## 🛠 Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Java
+* DSA
+* Salesforce
+* React
+* javaScript
+* Git & GitHub
+
+## 🚀 Projects
+
+* AgriSmart AI
+* Hospital Management System
+* Java DSA Practice
+
+## 📫 Connect
+
+* LinkedIn: www.linkedin.com/in/
+supesh-deshmukh-a883602a2
+
+* Email: supeshdeshmukh5@gmail.com
