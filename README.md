@@ -9,7 +9,6 @@
 * Java
 * DSA
 * Salesforce
-* React
 * javaScript
 * Git & GitHub
 
